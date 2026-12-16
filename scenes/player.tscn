@@ -1,24 +1,22 @@
 [gd_scene format=3 uid="uid://djjoy5rmqc7wd"]
 
-[ext_resource type="Texture2D" uid="uid://cuk5to175ntl1" path="res://icon.svg" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://cd8xung5gwesu" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://d33jwb46asj5d" path="res://assets/player.png" id="2_g2els"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u25wa"]
-size = Vector2(106, 108)
+size = Vector2(54, 57)
 
-[node name="Node2D" type="Node2D" unique_id=1056798281]
-
-[node name="Player" type="CharacterBody2D" parent="." unique_id=378829278]
+[node name="Player" type="CharacterBody2D" unique_id=378829278]
 motion_mode = 1
 script = ExtResource("1_g2els")
 
-[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1514027599]
-texture = ExtResource("1_3vyb7")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1514027599]
+texture = ExtResource("2_g2els")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1903025967]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1903025967]
 shape = SubResource("RectangleShape2D_u25wa")
 
-[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1758573527]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1758573527]
 offset = Vector2(300, 0)
 limit_top = 0
 limit_bottom = 640
